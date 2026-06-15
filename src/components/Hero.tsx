@@ -90,45 +90,92 @@ export default function Hero () {
           </div>
         </div>
       </div>
-      <div className='absolute right-0 top-0 hidden lg:flex items-center justify-center w-[45%] h-full'>
+      <div
+        className='
+    relative flex items-center justify-center
+    w-full h-[350px]
+    md:h-[450px]
+    lg:absolute lg:right-0 lg:top-0 lg:w-[45%] lg:h-full
+  '
+      >
         {/* Emerald Glow */}
         <div
-          className='absolute w-[420px] h-[420px] rounded-full
-      bg-emerald-500/20 dark:bg-emerald-400/30
-      blur-[120px]'
+          className='
+      absolute
+      w-[250px] h-[250px]
+      md:w-[350px] md:h-[350px]
+      lg:w-[420px] lg:h-[420px]
+      rounded-full
+      bg-emerald-500/20
+      dark:bg-emerald-400/30
+      blur-[80px]
+      lg:blur-[120px]
+    '
         />
 
         {/* Cyan Glow */}
         <div
-          className='absolute w-[380px] h-[380px] rounded-full
-      bg-cyan-500/20 dark:bg-cyan-400/25
-      blur-[100px] translate-x-16 translate-y-8'
+          className='
+      absolute
+      w-[220px] h-[220px]
+      md:w-[320px] md:h-[320px]
+      lg:w-[380px] lg:h-[380px]
+      rounded-full
+      bg-cyan-500/20
+      dark:bg-cyan-400/25
+      blur-[70px]
+      lg:blur-[100px]
+      translate-x-8
+      md:translate-x-12
+      lg:translate-x-16
+      translate-y-4
+      md:translate-y-6
+      lg:translate-y-8
+    '
         />
 
         {/* Outer Ring */}
         <div
-          className='absolute w-[500px] h-[500px] rounded-full
+          className='
+      absolute
+      w-[280px] h-[280px]
+      md:w-[400px] md:h-[400px]
+      lg:w-[500px] lg:h-[500px]
+      rounded-full
       border border-slate-300/40
-      dark:border-white/10'
+      dark:border-white/10
+    '
         />
 
         {/* Inner Ring */}
         <div
-          className='absolute w-[420px] h-[420px] rounded-full
+          className='
+      absolute
+      w-[240px] h-[240px]
+      md:w-[340px] md:h-[340px]
+      lg:w-[420px] lg:h-[420px]
+      rounded-full
       border border-slate-300/20
-      dark:border-white/5'
+      dark:border-white/5
+    '
         />
 
         {/* Hero Image */}
         <img
           src={heroImage}
           alt='Hero'
-          className='relative z-10 w-[420px] h-[520px] object-cover'
+          className='
+      relative z-10
+      w-[220px] h-[280px]
+      md:w-[320px] md:h-[400px]
+      lg:w-[420px] lg:h-[520px]
+      object-cover
+    '
           style={{
             WebkitMaskImage:
-              'radial-gradient(ellipse at center, black 40%, transparent 80%)',
+              'radial-gradient(ellipse at center, black 45%, transparent 85%)',
             maskImage:
-              'radial-gradient(ellipse at center, black 40%, transparent 80%)'
+              'radial-gradient(ellipse at center, black 45%, transparent 85%)'
           }}
         />
       </div>
